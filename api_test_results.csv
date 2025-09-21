@@ -1,0 +1,17 @@
+Question ID,Query,Answer,Reranker Used,Abstain
+1,What are common machine hazards?,"Changes with respect to the second edition 
+(BGIA Report 2/2008e):
+• References to standards updated...",True,False
+2,How should chemical spills be handled?,,True,True
+3,What precautions are necessary when operating heavy equipment?,"Safety and functional safety
+A general guide
+2  Safety and functional safety | ABB brochure 1SFC0010...",True,False
+4,Describe the importance of lockout-tagout procedures.,,True,True
+5,What is the role of personal protective equipment?,,True,True
+6,How to prevent electrical accidents in factories?,"Safety related control
+systems for machinery
+Principles, standards and implementation
+(Revision 5 of...",True,False
+7,Explain emergency evacuation protocols.,"OSHA also highlights that awareness devices should be used in the industrial robotics system. 
+These...",True,False
+8,How should hazardous waste be disposed?,,True,True
